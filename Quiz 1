@@ -1,0 +1,96 @@
+#include<iostream>
+using namespace std;
+
+class library{
+	public:
+		library(string title,string author,int id){
+			title->title=title;
+			author->author=author;
+			id->id=id;
+		}
+		virtual void display(){
+			cout<<"Title: "<<title;
+			cout<<"author: "<<author;
+			cout<<"id: "<<id;
+		}
+};
+
+class book:public library{
+	int numpages;
+	string genre;
+	
+	public:
+		book(string title,string author,int id)
+			library(title,author,id){
+				this->genre=genre;
+				this->numpages=numpages;
+				
+			}
+			display()override{
+			cout<<genre;
+			cout<<numpages;
+			}
+		bool long(){
+			if(numpages>300){
+				return true;
+			}
+			else{
+				return false;
+			}
+		}	
+};
+
+class magazine:public library{
+	int numissue;
+	string month;
+	
+	public:
+		book(string title,string author,int id)
+		library(title,author,id){
+			this->numissue=numissue;
+			this->month=month;
+			
+		}
+		void display()override{
+			cout<<numissue;
+			cout<<month;
+		
+			
+};
+class audiobook:public library{
+	int duration;
+	string narrator;
+	
+	public:
+		book(string title,string author,int id)
+		library(title,author,id){
+			this->duration=duration;
+			this->narrator=narrator;
+		}
+		void display()override{
+		cout<<this->duration>>endl;
+		cout<<this->narrator>>endl;
+		}
+	bool time(){
+		if(duration>60){
+			return true;
+		}
+		else{
+			return false;
+		}
+	}
+		
+};
+
+
+		
+int main(){
+	book.b1("mus","mus",9056,9087,"hxdf");
+	book.b2("mus","mus",9056,9087,"hxdf");
+	if(b1.long()){
+		cout<<"This is a long material :"
+	}
+	audiobook a1
+	}
+	
+}
